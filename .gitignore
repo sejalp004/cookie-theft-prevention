@@ -1,0 +1,7 @@
+# Ignore sensitive files
+db.php
+setuser.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
